@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:22:25+00:00",
+  "generated_at": "2026-12-23T23:29:16+00:00",
   "sample": false,
   "area": "global",
   "window_days": 7,
@@ -14,19 +14,19 @@
         "265",
         "266"
       ],
-      "seen": 630,
+      "seen": 629,
       "confirmed_ge": 0,
       "confirmed_lt": 0,
-      "likely_ge": 169,
+      "likely_ge": 168,
       "likely_lt": 447,
       "unknown": 14,
       "types": {
         "passenger": 189,
-        "cargo": 40,
+        "cargo": 39,
         "tanker": 44,
-        "fishing": 77,
+        "fishing": 78,
         "highspeed": 3,
-        "special": 194,
+        "special": 193,
         "pleasure": 19,
         "other": 48,
         "unknown": 16
@@ -35,7 +35,7 @@
         "unknown": 14,
         "lt40": 447,
         "40-99": 96,
-        "100-199": 57,
+        "100-199": 56,
         "ge200": 16
       },
       "matrix": {
@@ -50,7 +50,7 @@
           "unknown": 0,
           "lt40": 15,
           "40-99": 11,
-          "100-199": 7,
+          "100-199": 6,
           "ge200": 7
         },
         "tanker": {
@@ -62,7 +62,7 @@
         },
         "fishing": {
           "unknown": 1,
-          "lt40": 70,
+          "lt40": 71,
           "40-99": 6,
           "100-199": 0,
           "ge200": 0
@@ -76,7 +76,7 @@
         },
         "special": {
           "unknown": 3,
-          "lt40": 179,
+          "lt40": 178,
           "40-99": 12,
           "100-199": 0,
           "ge200": 0
@@ -112,44 +112,44 @@
         "258",
         "259"
       ],
-      "seen": 3201,
+      "seen": 3202,
       "confirmed_ge": 0,
       "confirmed_lt": 0,
-      "likely_ge": 1174,
-      "likely_lt": 2002,
+      "likely_ge": 1171,
+      "likely_lt": 2006,
       "unknown": 25,
       "types": {
-        "passenger": 424,
-        "cargo": 1128,
+        "passenger": 423,
+        "cargo": 1129,
         "tanker": 113,
-        "fishing": 523,
-        "highspeed": 129,
-        "special": 434,
+        "fishing": 525,
+        "highspeed": 130,
+        "special": 435,
         "pleasure": 19,
-        "other": 424,
-        "unknown": 7
+        "other": 422,
+        "unknown": 6
       },
       "lengths": {
         "unknown": 25,
-        "lt40": 2002,
-        "40-99": 881,
+        "lt40": 2006,
+        "40-99": 880,
         "100-199": 234,
-        "ge200": 59
+        "ge200": 57
       },
       "matrix": {
         "passenger": {
           "unknown": 1,
-          "lt40": 170,
+          "lt40": 169,
           "40-99": 166,
           "100-199": 74,
           "ge200": 13
         },
         "cargo": {
           "unknown": 6,
-          "lt40": 719,
-          "40-99": 314,
-          "100-199": 66,
-          "ge200": 23
+          "lt40": 720,
+          "40-99": 315,
+          "100-199": 67,
+          "ge200": 21
         },
         "tanker": {
           "unknown": 0,
@@ -160,21 +160,21 @@
         },
         "fishing": {
           "unknown": 1,
-          "lt40": 342,
-          "40-99": 179,
+          "lt40": 343,
+          "40-99": 180,
           "100-199": 1,
           "ge200": 0
         },
         "highspeed": {
           "unknown": 0,
-          "lt40": 118,
+          "lt40": 119,
           "40-99": 11,
           "100-199": 0,
           "ge200": 0
         },
         "special": {
           "unknown": 9,
-          "lt40": 367,
+          "lt40": 368,
           "40-99": 52,
           "100-199": 6,
           "ge200": 0
@@ -188,8 +188,8 @@
         },
         "other": {
           "unknown": 7,
-          "lt40": 259,
-          "40-99": 126,
+          "lt40": 260,
+          "40-99": 123,
           "100-199": 29,
           "ge200": 3
         },
@@ -197,7 +197,7 @@
           "unknown": 0,
           "lt40": 2,
           "40-99": 2,
-          "100-199": 2,
+          "100-199": 1,
           "ge200": 1
         }
       }
@@ -209,16 +209,16 @@
         "219",
         "220"
       ],
-      "seen": 666,
+      "seen": 660,
       "confirmed_ge": 0,
       "confirmed_lt": 0,
-      "likely_ge": 326,
+      "likely_ge": 320,
       "likely_lt": 328,
       "unknown": 12,
       "types": {
         "passenger": 59,
-        "cargo": 114,
-        "tanker": 87,
+        "cargo": 111,
+        "tanker": 84,
         "fishing": 128,
         "highspeed": 46,
         "special": 134,
@@ -230,8 +230,8 @@
         "unknown": 12,
         "lt40": 328,
         "40-99": 136,
-        "100-199": 119,
-        "ge200": 71
+        "100-199": 116,
+        "ge200": 68
       },
       "matrix": {
         "passenger": {
@@ -245,15 +245,15 @@
           "unknown": 0,
           "lt40": 16,
           "40-99": 23,
-          "100-199": 19,
-          "ge200": 56
+          "100-199": 18,
+          "ge200": 54
         },
         "tanker": {
           "unknown": 0,
           "lt40": 3,
           "40-99": 10,
-          "100-199": 65,
-          "ge200": 9
+          "100-199": 63,
+          "ge200": 8
         },
         "fishing": {
           "unknown": 6,
